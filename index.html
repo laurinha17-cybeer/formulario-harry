@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hogwarts - Formulário Bruxo</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, serif;
+    background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+    url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:30px;
+}
+
+form{
+    width:750px;
+    background:#f4e8c1;
+    border:6px solid #8b6b2f;
+    border-radius:18px;
+    box-shadow:0 0 30px rgba(0,0,0,.8);
+}
+
+fieldset{
+    border:none;
+    padding:35px;
+}
+
+legend{
+    font-size:38px;
+    color:#6d0000;
+    text-align:center;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+p{
+    text-align:center;
+    color:#333;
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-top:18px;
+    margin-bottom:6px;
+    font-weight:bold;
+    color:#3b2a1a;
+}
+
+input[type=text],
+input[type=email],
+input[type=date],
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:2px solid #8b6b2f;
+    font-size:16px;
+    background:#fffef6;
+}
+
+textarea{
+    resize:none;
+}
+
+.grupo{
+    margin-top:10px;
+}
+
+.grupo label{
+    display:inline;
+    margin-right:18px;
+    font-weight:normal;
+}
+
+input[type=radio],
+input[type=checkbox]{
+    margin-right:5px;
+}
+
+input[type=range]{
+    width:100%;
+}
+
+.botao{
+    width:100%;
+    margin-top:30px;
+    padding:15px;
+    background:#740001;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.botao:hover{
+    background:#4b0000;
+}
+
+h3{
+    margin-top:22px;
+    color:#6d0000;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<form action="https://webhook.site/58cf09bd-9fa2-48aa-905c-067b702f440f" method="POST">
+
+<fieldset>
+
+<legend>⚡ Hogwarts ⚡</legend>
+
+<p><b>Preencha sua ficha para ingressar na Escola de Magia e Bruxaria de Hogwarts.</b></p>
+
+<label>Nome do Bruxo</label>
+<input
+type="text"
+name="nome"
+maxlength="50"
+required>
+
+<label>Coruja Eletrônica (E-mail)</label>
+<input
+type="email"
+name="email"
+required>
+
+<label>Feitiço Favorito</label>
+<input
+type="text"
+name="feitico"
+required>
+
+<h3>🏰 Escolha sua Casa</h3>
+
+<div class="grupo">
+
+<input type="radio" name="casa" value="Grifinória" required>
+<label>🦁 Grifinória</label><br><br>
+
+<input type="radio" name="casa" value="Sonserina">
+<label>🐍 Sonserina</label><br><br>
+
+<input type="radio" name="casa" value="Corvinal">
+<label>🦅 Corvinal</label><br><br>
+
+<input type="radio" name="casa" value="Lufa-Lufa">
+<label>🦡 Lufa-Lufa</label>
+
+</div>
+
+<h3>📚 Disciplinas Favoritas</h3>
+
+<div class="grupo">
+
+<input type="checkbox" name="materia" value="Poções">
+<label>Poções</label><br>
+
+<input type="checkbox" name="materia" value="Feitiços">
+<label>Feitiços</label><br>
+
+<input type="checkbox" name="materia" value="Herbologia">
+<label>Herbologia</label><br>
+
+<input type="checkbox" name="materia" value="Defesa Contra as Artes das Trevas">
+<label>Defesa Contra as Artes das Trevas</label><br>
+
+<input type="checkbox" name="materia" value="Transfiguração">
+<label>Transfiguração</label>
+
+</div>
+
+<label>🧙 Personagem Favorito</label>
+
+<select name="personagem" required>
+
+<option value="">Escolha</option>
+
+<option>Harry Potter</option>
+<option>Hermione Granger</option>
+<option>Ron Weasley</option>
+<option>Draco Malfoy</option>
+<option>Luna Lovegood</option>
+<option>Severo Snape</option>
+<option>Alvo Dumbledore</option>
+<option>Minerva McGonagall</option>
+
+</select>
+
+<label>📅 Quando você recebeu sua carta de Hogwarts?</label>
+
+<input type="date" name="carta">
+
+<label>✨ Nível de fã de Harry Potter</label>
+
+<input
+type="range"
+name="fa"
+min="0"
+max="10">
+
+<label>📖 Conte como seria seu primeiro dia em Hogwarts</label>
+
+<textarea
+name="historia"
+rows="6"
+maxlength="300"
+placeholder="Escreva sua aventura..."
+></textarea>
+
+<input
+class="botao"
+type="submit"
+value="⚡ Enviar para Hogwarts ⚡">
+
+</fieldset>
+
+</form>
+
+</body>
+</html>
